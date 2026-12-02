@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+mlruns/
+mlartifacts/
+mlflow_projet.db
+mlflow.db
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+client_test.json
