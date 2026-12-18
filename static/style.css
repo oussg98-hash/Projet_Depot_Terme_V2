@@ -1,0 +1,427 @@
+
+/* ==========================================
+   1. Style general compact
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #243247;
+    font-size: 14px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* ==========================================
+   2. En-tete compact
+========================================== */
+
+.header {
+    background: linear-gradient(120deg, #102d52, #1769aa);
+    color: white;
+    padding: 17px 24px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.header h1 {
+    margin: 0 0 5px;
+    font-size: 23px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.modele {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* ==========================================
+   3. Conteneur principal
+========================================== */
+
+.container {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 24px 28px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.introduction {
+    margin-bottom: 18px;
+}
+
+.introduction h2 {
+    margin: 0 0 7px;
+    color: #17365d;
+    font-size: 21px;
+}
+
+.introduction p {
+    margin: 0;
+    color: #66758a;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   4. Choix du mode
+========================================== */
+
+.choix-mode {
+    margin-bottom: 18px;
+    padding: 15px 18px;
+    background: #f0f5fb;
+    border: 1px solid #dce7f3;
+    border-radius: 10px;
+}
+
+.choix-mode h2 {
+    margin: 0 0 12px;
+    color: #17365d;
+    font-size: 17px;
+}
+
+.modes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.option-mode {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 13px;
+    background: white;
+    border: 1px solid #cdd7e3;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.option-mode:hover {
+    border-color: #1769aa;
+}
+
+.option-mode:has(input:checked) {
+    border-color: #1769aa;
+    background: #e8f2fc;
+    color: #105386;
+}
+
+.option-mode input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #1769aa;
+}
+
+/* ==========================================
+   5. Sections
+========================================== */
+
+#section-test,
+#section-manuelle {
+    padding: 18px 20px;
+    border: 1px solid #e5ebf2;
+    border-radius: 10px;
+    background: white;
+}
+
+#section-test h2,
+#section-manuelle h2 {
+    margin: 0 0 8px;
+    color: #17365d;
+    font-size: 18px;
+}
+
+#section-test p,
+#section-manuelle p {
+    margin: 0 0 12px;
+    color: #66758a;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#section-test .champ {
+    margin-top: 14px;
+}
+
+/* ==========================================
+   6. Formulaire compact
+========================================== */
+
+.formulaire {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 18px;
+    margin-top: 16px;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.champ label {
+    margin-bottom: 6px;
+    color: #34445a;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.champ input,
+.champ select,
+#client-test {
+    width: 100%;
+    height: 39px;
+    padding: 8px 11px;
+    border: 1px solid #cdd7e3;
+    border-radius: 7px;
+    background: white;
+    color: #243247;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.champ input:focus,
+.champ select:focus,
+#client-test:focus {
+    outline: none;
+    border-color: #1769aa;
+    box-shadow: 0 0 0 2px rgba(23, 105, 170, 0.12);
+}
+
+/* ==========================================
+   7. Boutons
+========================================== */
+
+.actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+button {
+    flex: 1;
+    min-height: 39px;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 7px;
+    background: #1769aa;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background: #105386;
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+button.secondaire {
+    background: #e9eef5;
+    color: #34445a;
+}
+
+button.secondaire:hover:not(:disabled) {
+    background: #dce5f0;
+}
+
+#bouton-predire-test {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* ==========================================
+   8. Informations du client
+========================================== */
+
+.informations-client {
+    margin-top: 16px;
+    padding: 15px;
+    background: #f7f9fc;
+    border: 1px solid #e5ebf2;
+    border-radius: 9px;
+}
+
+.informations-client h3 {
+    margin: 0 0 12px;
+    color: #17365d;
+    font-size: 16px;
+}
+
+#details-client {
+    color: #34445a;
+    line-height: 1.5;
+}
+
+.details-grille {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.detail-item {
+    min-width: 0;
+    padding: 11px;
+    background: white;
+    border: 1px solid #e5ebf2;
+    border-radius: 7px;
+}
+
+.detail-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #66758a;
+    font-size: 11px;
+}
+
+.detail-valeur {
+    display: block;
+    color: #17365d;
+    font-size: 14px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   9. Resultat
+========================================== */
+
+.resultat-section {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #e5ebf2;
+}
+
+.resultat-section h2 {
+    margin: 0 0 12px;
+    color: #17365d;
+    font-size: 18px;
+}
+
+.resultat {
+    padding: 16px;
+    background: #f0f5fb;
+    border-radius: 9px;
+    line-height: 1.6;
+    text-align: center;
+    font-size: 14px;
+}
+
+.resultat strong {
+    font-size: 17px;
+}
+
+.resultat.positif {
+    background: #e6f6ec;
+    color: #17643a;
+}
+
+.resultat.negatif {
+    background: #fff3e8;
+    color: #8a4c10;
+}
+
+.resultat.erreur {
+    background: #fff0f0;
+    color: #a52222;
+}
+
+/* ==========================================
+   10. Note et footer
+========================================== */
+
+.note {
+    margin-top: 10px;
+    color: #66758a;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+footer {
+    padding: 12px;
+    text-align: center;
+    color: #8895a5;
+    font-size: 12px;
+}
+
+/* ==========================================
+   11. Responsive
+========================================== */
+
+@media (max-width: 650px) {
+
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .container {
+        margin: 12px;
+        padding: 18px;
+    }
+
+    .modes,
+    .formulaire {
+        grid-template-columns: 1fr;
+    }
+
+    .details-grille {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    #section-test,
+    #section-manuelle {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .details-grille {
+        grid-template-columns: 1fr;
+    }
+}
